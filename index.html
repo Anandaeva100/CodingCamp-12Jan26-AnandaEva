@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Property | Exclusive Living</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">BEST<span>PROPERTY</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">About Us</a></li>
+        <li><a href="#message">Contact Us</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <header id="home">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h1 id="welcome-text">Finding Your Dream Home</h1>
+          <p>
+            Investasi masa depan dengan hunian premium di lokasi paling
+            strategis.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section id="profile">
+      <div class="section-title">
+        <h2>Our Presence</h2>
+        <p>
+          Kantor operasional kami siap melayani Anda di berbagai kota besar.
+        </p>
+      </div>
+      <div class="profile-container">
+        <div class="profile-card">
+          <div class="icon-box"><i class="fas fa-city"></i></div>
+          <h4>Jakarta</h4>
+          <p>Pusat Bisnis & Hub Utama</p>
+        </div>
+        <div class="profile-card">
+          <div class="icon-box"><i class="fas fa-building"></i></div>
+          <h4>Bandung</h4>
+          <p>Hunian Resort & Villa</p>
+        </div>
+        <div class="profile-card">
+          <div class="icon-box"><i class="fas fa-landmark"></i></div>
+          <h4>Surabaya</h4>
+          <p>Pengembangan Kawasan Industri</p>
+        </div>
+      </div>
+
+      <div class="company-info">
+        <div class="info-text">
+          <h3>Visi Kami</h3>
+          <p>
+            Menjadi pengembang properti terintegrasi yang menghadirkan kualitas
+            hidup lebih baik melalui inovasi dan desain berkelanjutan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="message">
+      <div class="section-title">
+        <h2>Hubungi Kami</h2>
+        <p>Tinggalkan pesan untuk konsultasi unit atau kunjungan lokasi.</p>
+      </div>
+      <div class="flex-container">
+        <div class="form-wrapper">
+          <form id="message-form">
+            <input
+              type="text"
+              id="input-name"
+              placeholder="Nama Lengkap"
+              required
+            />
+            <input type="date" id="input-dob" required />
+            <div class="gender-selection">
+              <label
+                ><input type="radio" name="gender" value="Laki-Laki" checked />
+                Pria</label
+              >
+              <label
+                ><input type="radio" name="gender" value="Perempuan" />
+                Wanita</label
+              >
+            </div>
+            <textarea
+              id="input-message"
+              placeholder="Pesan Anda..."
+              rows="4"
+              required
+            ></textarea>
+            <button type="submit">
+              Kirim Pesan <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+        <div class="result-box" id="result-box">
+          <h4>Resume Pengajuan</h4>
+          <div class="result-content">
+            <p><i class="far fa-clock"></i> <span id="current-time">-</span></p>
+            <hr />
+            <p><strong>Nama:</strong> <span id="res-name"></span></p>
+            <p><strong>Tgl Lahir:</strong> <span id="res-dob"></span></p>
+            <p><strong>Gender:</strong> <span id="res-gender"></span></p>
+            <p><strong>Pesan:</strong> <span id="res-message"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BEST PROPERTY. Created By Ananda Eva.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
